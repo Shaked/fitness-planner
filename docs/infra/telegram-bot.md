@@ -1,7 +1,7 @@
 # Telegram Bot — Runbook
 
 **Status:** Implemented; awaiting activation credentials from Shaked.  
-**Relates to:** [#27](https://github.com/agentic-yankiz/fitness-planner/issues/27)
+**Relates to:** [#27](https://github.com/Shaked/fitness-planner/issues/27)
 
 ---
 

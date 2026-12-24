@@ -36,7 +36,7 @@ Data-flow contract (SQLite ↔ tracking/ markdown, export, backfill): [`docs/arc
 ### Write-auth
 
 Mutating methods (`POST/PUT/PATCH/DELETE`) pass through an auth middleware
-(the enforcement half of [#26](https://github.com/agentic-yankiz/fitness-planner/issues/26)):
+(the enforcement half of [#26](https://github.com/Shaked/fitness-planner/issues/26)):
 
 - `Tailscale-User-Login == klein.shaked@gmail.com` -> allow (owner, header injected by
   the Tailscale proxy).

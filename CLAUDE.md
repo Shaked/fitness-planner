@@ -1,8 +1,8 @@
-> **Org rules:** read `CLAUDE.md` in `agentic-yankiz/agents-mgmt` — applies here unless explicitly overridden below.
+@AGENTS.md
 
-# CLAUDE.md — workout-program project
+# Fitness Planner
 
-Guidance for AI assistants working in this project. This is a **docs-only project**
+This is a **docs-only project**
 (Markdown training plan + knowledge base) for **Shaked** (see `athlete-profile.md`).
 Goals: one-arm pull-up, planche, fat loss without cardio. 4 days/week, 2 bouldering,
 plus a shoulder-physio block for a flagged left front-shoulder issue.
@@ -24,7 +24,6 @@ plus a shoulder-physio block for a flagged left front-shoulder issue.
 - **Skills** (`.claude/skills/`): `show-weekly-plan`, `log-workout`, `advance-week`,
   `pro-trainer` (evidence + logged-results coaching), `grill-me` (stress-test a plan/decision),
   `kanban` (show GitHub issue backlog as a kanban board).
-- Run Claude from inside `workout-program/` so these are picked up.
 
 ## Backlog
 - `docs/TASK-training-feedback-loop.md` — feedback loop. **GitHub-Actions automation parked
@@ -51,7 +50,7 @@ not deploy anywhere. Read-only — `PLAN.md` always wins.
 5. **Videos must be real & reputable** (prefer Hooper's Beta + established calisthenics
    channels). Keep the video title next to each link.
 6. **Update `tracking/` and baselines**, not just the plan, when progressing a cycle.
-7. Follow the root `../CLAUDE.md` (branch discipline, minimal changes, no secrets).
+7. Work on a branch, keep changes minimal, and never commit secrets.
 
 ## Not medical advice
 General fitness programming. The shoulder issue is undiagnosed — always keep the disclaimer
