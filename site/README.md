@@ -9,7 +9,7 @@ The canonical deploy is local-only:
 ```text
 main changes on GitHub -> launchd service fetches origin/main -> fast-forward merge
   -> npm build (./dist) + node server.mjs on 127.0.0.1:3000
-  -> Caddy reverse-proxies /fitness/* -> 127.0.0.1:3000 on localhost:8080
+  -> the Mac's shared Caddy sends /fitness/* to 127.0.0.1:3000
   -> Tailscale Serve exposes https://shakedm2.tail0b783.ts.net/fitness/
 ```
 
@@ -104,7 +104,6 @@ The service:
 
 - starts on login and restarts if it exits
 - builds the site immediately
-- configures Tailscale Serve for `/fitness`
 - checks `origin/main` every 60 seconds
 - fast-forwards only when the local worktree is clean
 - rebuilds after every successful update
@@ -123,11 +122,8 @@ tail -f ~/Library/Logs/fitness-planner/site-launchd.err.log
 
 - macOS launchd
 - Node **>= 22.5** (the server uses the built-in `node:sqlite`; the launchd service runs the Homebrew Node — do not run installs with an older nvm Node)
-- Caddy (`brew install caddy`)
-- Tailscale signed in on the laptop
-
-The script also finds the macOS Tailscale app CLI at
-`/Applications/Tailscale.app/Contents/MacOS/Tailscale` when `tailscale` is not on `PATH`.
+- The shared Caddy and Tailscale setup on the laptop. It reads this repo's `/fitness` path and port from `.tailscale.json`
+- For `npm run dev` only: `caddy` on `PATH`
 
 ## Current Week
 

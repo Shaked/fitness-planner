@@ -1,6 +1,6 @@
 # Validate the static fitness site. Deployment is intentionally local-only:
-# the laptop launchd service fast-forwards main, rebuilds, serves with Caddy,
-# and exposes /fitness through Tailscale Serve.
+# the laptop launchd service fast-forwards main, rebuilds and serves. The laptop's
+# shared Caddy and Tailscale Serve expose it at /fitness.
 name: Workout Program Site
 
 on:

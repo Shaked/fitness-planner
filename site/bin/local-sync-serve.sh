@@ -4,7 +4,6 @@ set -u
 ROOT="${FITNESS_PLANNER_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}"
 SITE="$ROOT/site"
 LOG_DIR="${FITNESS_SITE_LOG_DIR:-$HOME/Library/Logs/fitness-planner}"
-PORT="${FITNESS_SITE_PORT:-8080}"
 SERVER_PORT="${FITNESS_SERVER_PORT:-3000}"
 BASE_PATH="${FITNESS_SITE_BASE_PATH:-/fitness}"
 SYNC_INTERVAL="${FITNESS_SITE_SYNC_INTERVAL:-60}"
@@ -17,37 +16,6 @@ log() {
   printf '%s %s\n' "$(date -u '+%Y-%m-%dT%H:%M:%SZ')" "$*"
 }
 
-find_binary() {
-  local configured="$1"
-  local fallback="$2"
-  local name="$3"
-
-  if [ -n "$configured" ] && [ -x "$configured" ]; then
-    printf '%s\n' "$configured"
-    return 0
-  fi
-  if command -v "$name" >/dev/null 2>&1; then
-    command -v "$name"
-    return 0
-  fi
-  if [ -n "$fallback" ] && [ -x "$fallback" ]; then
-    printf '%s\n' "$fallback"
-    return 0
-  fi
-  return 1
-}
-
-CADDY_BIN="$(find_binary "${CADDY_BIN:-}" "" caddy || true)"
-TAILSCALE_BIN="$(find_binary "${TAILSCALE_BIN:-}" "/Applications/Tailscale.app/Contents/MacOS/Tailscale" tailscale || true)"
-TAILSCALE_CONFIGURED=0
-RESTART_CADDY_AFTER_SYNC=0
-RESTART_SERVER_AFTER_SYNC=0
-
-if [ -z "$CADDY_BIN" ]; then
-  log "missing caddy; install with: brew install caddy"
-  exit 1
-fi
-
 if ! command -v git >/dev/null 2>&1; then
   log "missing git"
   exit 1
@@ -57,6 +25,8 @@ if ! command -v npm >/dev/null 2>&1; then
   log "missing npm/node"
   exit 1
 fi
+
+RESTART_SERVER_AFTER_SYNC=0
 
 install_dependencies() {
   # Always install at startup: near-instant no-op when current, and the only
@@ -133,10 +103,6 @@ sync_main() {
 
   build_site
 
-  if printf '%s\n' "$changed_files" | grep -qx 'site/Caddyfile'; then
-    RESTART_CADDY_AFTER_SYNC=1
-  fi
-
   if printf '%s\n' "$changed_files" | grep -qE '^site/(server\.mjs|migrate\.mjs|migrations/)'; then
     RESTART_SERVER_AFTER_SYNC=1
   fi
@@ -153,22 +119,8 @@ sync_main() {
   fi
 }
 
-configure_tailscale_serve() {
-  if [ -z "$TAILSCALE_BIN" ]; then
-    log "tailscale CLI not found; Caddy is still available at http://localhost:${PORT}${BASE_PATH}/"
-    return 0
-  fi
-
-  if "$TAILSCALE_BIN" serve --yes --bg --https=443 --set-path="$BASE_PATH" "http://127.0.0.1:${PORT}${BASE_PATH}" >/dev/null 2>&1; then
-    TAILSCALE_CONFIGURED=1
-    log "tailscale serve configured at ${BASE_PATH}/"
-  else
-    TAILSCALE_CONFIGURED=0
-    log "tailscale serve setup failed; check that Tailscale is running and HTTPS is enabled"
-  fi
-}
-
 start_server() {
+  # The shared Caddy on this Mac sends BASE_PATH here, without the prefix.
   # server.mjs runs pending migrations at boot and owns site/data/training.db.
   SERVER_PORT="$SERVER_PORT" node "$SITE/server.mjs" &
   SERVER_PID=$!
@@ -179,21 +131,6 @@ stop_server() {
   if [ -n "${SERVER_PID:-}" ] && kill -0 "$SERVER_PID" >/dev/null 2>&1; then
     kill "$SERVER_PID"
     wait "$SERVER_PID" 2>/dev/null || true
-  fi
-}
-
-start_caddy() {
-  SITE_DIST="$SITE/dist" FITNESS_SITE_PORT="$PORT" FITNESS_SERVER_PORT="$SERVER_PORT" "$CADDY_BIN" run \
-    --config "$SITE/Caddyfile" \
-    --adapter caddyfile &
-  CADDY_PID=$!
-  log "started caddy pid $CADDY_PID on localhost:${PORT}${BASE_PATH}/ -> node:${SERVER_PORT}"
-}
-
-stop_caddy() {
-  if [ -n "${CADDY_PID:-}" ] && kill -0 "$CADDY_PID" >/dev/null 2>&1; then
-    kill "$CADDY_PID"
-    wait "$CADDY_PID" 2>/dev/null || true
   fi
 }
 
@@ -252,7 +189,6 @@ maybe_backup() {
 
 cleanup() {
   stop_bot
-  stop_caddy
   stop_server
 }
 
@@ -263,8 +199,6 @@ install_dependencies
 build_site
 start_server
 maybe_backup
-configure_tailscale_serve
-start_caddy
 start_bot
 
 while true; do
@@ -276,19 +210,10 @@ while true; do
     start_server
   fi
 
-  if ! kill -0 "$CADDY_PID" >/dev/null 2>&1; then
-    log "caddy exited; restarting"
-    start_caddy
-  fi
-
   # Restart bot if it exited unexpectedly, or if bot files / .env changed.
   if [ -n "${BOT_PID:-}" ] && ! kill -0 "$BOT_PID" >/dev/null 2>&1; then
     log "telegram-bot exited; restarting"
     start_bot
-  fi
-
-  if [ "$TAILSCALE_CONFIGURED" -ne 1 ]; then
-    configure_tailscale_serve
   fi
 
   maybe_backup
@@ -300,13 +225,5 @@ while true; do
     stop_server
     start_server
     RESTART_SERVER_AFTER_SYNC=0
-  fi
-
-  if [ "$RESTART_CADDY_AFTER_SYNC" -eq 1 ]; then
-    log "caddy config changed; restarting"
-    stop_caddy
-    start_caddy
-    configure_tailscale_serve
-    RESTART_CADDY_AFTER_SYNC=0
   fi
 done

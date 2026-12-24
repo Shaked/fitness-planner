@@ -109,7 +109,7 @@ If the token is compromised:
 | `site/telegram/bot.mjs` | Bot implementation (long-poll loop + formatters) |
 | `site/migrations/003_audit.sql` | Audit table schema |
 | `site/.env` | Secrets (gitignored, not in repo) |
-| `site/bin/local-sync-serve.sh` | Supervises the bot alongside node + caddy |
+| `site/bin/local-sync-serve.sh` | Supervises the bot alongside node |
 | `test/telegram.test.mjs` | Unit tests — formatters + allowlist logic |
 
 ---

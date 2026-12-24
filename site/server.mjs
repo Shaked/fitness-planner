@@ -4,7 +4,7 @@
  *
  * Topology:
  *   Tailscale Serve (TLS + identity headers)
- *     → Caddy :8080 (strip /fitness prefix, forward to this server)
+ *     → shared Caddy (strip /fitness prefix, forward to this server)
  *       → Node :3000 (this file)
  *
  * Routes (paths as seen by Node, after Caddy strips /fitness):

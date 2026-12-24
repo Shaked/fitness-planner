@@ -1,6 +1,8 @@
 # Tailscale Serving — Multi-Project Path Convention
 
-**Status:** Active  
+**Status:** Partly replaced. The laptop now has one shared Caddy for all projects, set up outside
+this repo. This project runs only its Node server on `127.0.0.1:3000`, and no longer runs its own Caddy
+or registers a Tailscale path. The threat model and write-auth design below still apply.  
 **Relates to:** [#26](https://github.com/Shaked/fitness-planner/issues/26)
 
 ## Overview
