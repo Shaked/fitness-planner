@@ -1,7 +1,7 @@
 # Tailscale Serving — Multi-Project Path Convention
 
 **Status:** Active  
-**Relates to:** [#26](https://github.com/agentic-yankiz/fitness-planner/issues/26)
+**Relates to:** [#26](https://github.com/Shaked/fitness-planner/issues/26)
 
 ## Overview
 
