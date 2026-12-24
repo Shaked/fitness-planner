@@ -37,7 +37,6 @@ This folder ships its own helpers under [`.claude/`](.claude/):
 - **Agents** (`.claude/agents/`): `workout-coach`, `physio-advisor`, `progress-tracker`.
 - **Skills** (`.claude/skills/`): `show-weekly-plan`, `log-workout`, `advance-week`.
 
-Run Claude from inside `workout-program/` (or point it here) so these are discovered.
 See [`CLAUDE.md`](CLAUDE.md) for how agents should work in this project.
 
 ---
