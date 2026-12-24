@@ -6,6 +6,9 @@ LABEL="${FITNESS_SITE_LAUNCHD_LABEL:-com.shaked.fitness-planner.site}"
 PLIST="$HOME/Library/LaunchAgents/${LABEL}.plist"
 LOG_DIR="$HOME/Library/Logs/fitness-planner"
 UID_VALUE="$(id -u)"
+# launchd does not read the shell's PATH, so record where node and npm are now.
+command -v node >/dev/null || { echo "node is missing" >&2; exit 1; }
+NODE_DIR="$(dirname "$(command -v node)")"
 
 mkdir -p "$(dirname "$PLIST")" "$LOG_DIR"
 
@@ -41,13 +44,11 @@ cat > "$PLIST" <<PLIST
   <key>EnvironmentVariables</key>
   <dict>
     <key>PATH</key>
-    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <string>${NODE_DIR}:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
     <key>FITNESS_PLANNER_ROOT</key>
     <string>${ROOT}</string>
     <key>FITNESS_SITE_BASE_PATH</key>
     <string>/fitness</string>
-    <key>FITNESS_SITE_PORT</key>
-    <string>8080</string>
     <key>FITNESS_SITE_SYNC_INTERVAL</key>
     <string>60</string>
   </dict>

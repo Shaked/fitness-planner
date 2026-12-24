@@ -33,7 +33,7 @@ plus a shoulder-physio block for a flagged left front-shoulder issue.
 - `docs/TASK-github-pages-site.md` — **superseded by local Tailscale serving** in `site/`.
 
 ## The web site (`site/`)
-Static render of `PLAN.md` (the source of truth). It is served locally with Caddy at
+Static render of `PLAN.md` (the source of truth). It is served locally by a Node server, behind the laptop's shared Caddy, at
 `/fitness/` and exposed through Tailscale. The launchd service in
 `site/bin/local-sync-serve.sh` fast-forwards to `origin/main`, rebuilds, and keeps the
 server running after login/restart. The GitHub workflow only validates lint/build; it does
