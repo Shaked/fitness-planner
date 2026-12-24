@@ -122,7 +122,7 @@ tail -f ~/Library/Logs/fitness-planner/site-launchd.err.log
 
 - macOS launchd
 - Node **>= 22.5** (the server uses the built-in `node:sqlite`; the launchd service runs the Homebrew Node — do not run installs with an older nvm Node)
-- The shared Caddy and Tailscale setup on the laptop, which owns the `/fitness` path
+- The shared Caddy and Tailscale setup on the laptop. It reads this repo's `/fitness` path and port from `.tailscale.json`
 - For `npm run dev` only: `caddy` on `PATH`
 
 ## Current Week
