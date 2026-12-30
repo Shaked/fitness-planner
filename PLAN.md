@@ -69,6 +69,7 @@ One-arm sets are **per side**. "−20 kg" means 20 kg of help from a pulley or b
 ### Shoulder gate — read it before every session
 
 It covers one-arm pull-ups, chin-ups, max hangs, planche, overhead press and limit bouldering.
+If more than one row fits, follow the **lowest** one.
 
 | Left front shoulder | Do |
 |---|---|

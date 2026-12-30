@@ -93,7 +93,7 @@ const DEMOS = {
       <tr><td>Weighted chin-up</td><td>+30 kg</td><td class="rm-up">+37.5 kg × 4</td></tr>
       <tr><td>Max hang 14 mm</td><td>+20 kg</td><td class="rm-up">+20 kg × 8 s</td></tr>
       <tr><td>One-arm pull-up</td><td>—</td><td class="rm-up">assisted −7.5 kg × 3</td></tr>
-      <tr><td>Box squat / RDL</td><td>—</td><td class="rm-up">100 kg / 100 kg</td></tr>
+      <tr><td>Box squat / RDL</td><td>—</td><td class="rm-up">100 kg / 95 kg</td></tr>
       <tr><td>Climbing</td><td>V6 project</td><td class="rm-up">V6 sends ×3 🎉</td></tr>
     </tbody></table>
     <p class="rm-caption">Skipped sessions kept honest (<b>SKIPPED (0)</b>) — the plan rebuild feeds on this data.</p>`,

@@ -20,8 +20,8 @@ Move Shaked forward in the 4-week-wave-plus-deload cycle, using his logged numbe
    - **Deload → new block:** set **new baselines** from the best clean Week 3–4 numbers and
      update them in `PLAN.md` and `athlete-profile.md`. Consider progressing a skill level
      (e.g., planche lean → tuck planche; archer → assisted one-arm) if criteria are met.
-4. **Shoulder gate:** never advance planche-lean depth or one-arm lock-off load if
-   front-shoulder pain is trending up — defer to the `physio-advisor` mindset and hold.
+4. **Shoulder gate:** follow the shoulder gate table in `PLAN.md` for every exercise it covers, and never
+   go above the week table on those — defer to the `physio-advisor` mindset and hold.
 
 ## Output rules
 - State the new week/block and the **per-exercise decision (advance / hold / regress)** with
