@@ -13,19 +13,19 @@
 | Training age | Advanced (strong climber) |
 
 ## Current strength benchmarks
-> Updated 2026-07-05 from coach spreadsheet (cycles 1–2, Aug–Oct 2025).
-> Delta vs prior entries shown in parentheses.
+> Best **logged** results from the coach spreadsheet (cycles 1–2, Aug–Sep 2025), corrected 2026-12-30.
+> The last peak week (Oct 2025) was prescribed but never logged, so its numbers are not benchmarks.
 
 | Test | Number | Notes |
 |---|---|---|
-| Weighted pull-up (chest chin-up) | **+40 kg × 4** | ↑ was +30 kg; C2 W4 D1 prescription; 40 kg first appeared in C1 W1 |
-| Max hang, 14 mm edge | **+22.5 kg × 8 s** | ↑ was +20 kg; C2 W4 D1 peak prescription (22.5 kg ×2 sets) |
-| OAP assisted (D1 heavy) | **−7.5 kg × 3** | C2 W4 D1 peak; lowest assist load reached |
-| OAP assisted (D3 volume) | **−15 kg × 5** (C2 W3) | Higher assist, higher reps — volume track |
-| Isometric hang | **+20 kg × 30 s** | C2 W3 D5 prescribed (30 s); logged 25 s × 4 in C1 W4 |
-| Chin-up iso | **+40 kg × 15 s** | C2 W3 D5 prescribed; C1 W4 D5 logged ~15–20 s |
-| BB box back squat | **100 kg** | Reached C1 W3 D1; sustained through C2 |
-| BB RDL | **100 kg** | C2 W4 D3 prescription; last logged: 95 kg × 8 (C2 W3) |
+| Weighted pull-up (chest chin-up) | **+37.5 kg × 4** | C2 W3 D1; +40 kg × 3 in C1 W1. Prescribed, not logged: +40 kg × 4 |
+| Max hang, 14 mm edge | **+20 kg × 8 s** | C2 W3 D1, 3 sets. Prescribed, not logged: +22.5 kg |
+| OAP assisted (D1 heavy) | **−10 kg × 4** | C2 W2–W3; −7.5 kg × 3–4 in C1 W2–W3 |
+| OAP assisted (D3 volume) | **−17.5 kg × 5** | C2 W3 D3, all sets; −15 kg × 5 on the first sets in C1 W2 |
+| Isometric hang | **+20 kg × 25 s** | C2 W2 D5, 4 sets |
+| Chin-up iso | **+40 kg × 20 s** | C1 W4 D5, first set; dropped to 15 s by set 4 |
+| BB box back squat | **100 kg × 8** | C1 W3–W4 and C2 W3 D1 |
+| BB RDL | **95 kg × 8** | C2 W3 D3. Prescribed, not logged: 100 kg |
 | BB OHP | **55 kg × 4** | C2 W3; ↑ was 50 kg |
 | Climbing | **V6 sends** | First V6 in C1 deload (VKing); azure tape ×2 in C2 W1–W2 |
 | Finger target | **One-hand hang, 20 mm, both sides** | Long-term goal; feeds the OAP |

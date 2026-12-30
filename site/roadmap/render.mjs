@@ -99,17 +99,16 @@ const DEMOS = {
     <p class="rm-caption">Skipped sessions kept honest (<b>SKIPPED (0)</b>) — the plan rebuild feeds on this data.</p>`,
 
   plan: () => `
-    <p class="rm-note">Rewrites <code>PLAN.md</code> as the next cycle, seeded from the imported numbers.
-    Blocked on three decisions only Shaked can make:</p>
+    <p class="rm-note"><code>PLAN.md</code> as the next cycle, seeded from the logged 2025 numbers:</p>
     <div class="rm-gates">
-      <label><input type="checkbox" disabled> Days/week going forward — profile says <b>4–5</b>, the real program ran <b>6</b></label>
-      <label><input type="checkbox" disabled> Planche: still goal #2? (the real program barely trained it)</label>
-      <label><input type="checkbox" disabled> Who programs now — the coach's spreadsheet or this repo?</label>
+      <label><input type="checkbox" checked disabled> Days/week: <b>4</b>, chosen by Shaked</label>
+      <label><input type="checkbox" disabled> Planche: one gated skill slot — a proposal, Shaked confirms in review</label>
+      <label><input type="checkbox" disabled> This repo is the program of record — a proposal, Shaked confirms in review</label>
     </div>
     <div class="rm-beforeafter">
-      <div class="rm-card"><b>Now</b><br>4-day template<br>planche-lean day<br>stale loads</div>
+      <div class="rm-card"><b>Before</b><br>4-day template<br>planche-lean day<br>stale loads</div>
       <div class="rm-arrow">→</div>
-      <div class="rm-card rm-card-good"><b>Cycle 3</b><br>confirmed schedule<br>real baselines<br>physio-gated ramps</div>
+      <div class="rm-card rm-card-good"><b>Cycle 3</b><br>4 days, 2 bouldering<br>loads from real logs<br>shoulder-gated ramps</div>
     </div>`,
 
   physio: () => `

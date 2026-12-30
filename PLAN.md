@@ -12,81 +12,99 @@ week, then you start the cycle again with slightly better numbers.
 
 | Day | Focus | What |
 |---|---|---|
-| **Mon** | 🧗 **Boulder** | Limit bouldering (hard, long rests) + light shoulder warm-up |
-| **Tue** | 💪 **Strength A — Pull** | One-arm pull-up work + **14 mm repeaters** + planche skill + shoulder prehab |
+| **Mon** | 🧗 **Boulder** | Limit bouldering (hard, long rests) |
+| **Tue** | 💪 **Strength A — Pull + squat** | Heavy assisted one-arm pull-up, chin-up, box squat, row + shoulder prehab |
 | **Wed** | 😌 Rest | Walk, mobility, sleep |
 | **Thu** | 🧗 **Boulder** | Volume/technique climbing + core |
-| **Fri** | 💪 **Strength B — Push** | Planche work + **14 mm weighted max hang** + one-arm pull-up skill + shoulder prehab |
-| **Sat** | ⭐ *Optional Day 5* | Weak-points + fat-loss density finisher *(skip if only 4 days)* |
+| **Fri** | 💪 **Strength B — Push + hinge** | Max hang, planche skill, overhead press, light one-arm pull-up, RDL + shoulder prehab |
+| **Sat** | ⭐ *Optional Day 5* | Fat-loss density finisher *(skip if only 4 days)* |
 | **Sun** | 😌 Rest | Full rest |
 
 **Every session starts with the 8-min warm-up** (wrists + shoulders) — see bottom of page.
 
 ---
 
+## Before you start: check the loads
+
+The last logged session is from **September 2025**. So Week 1 starts about **15% below your best logged lifts**, and builds back towards them.
+
+| Lift | Best logged (2025) | Week 1 |
+|---|---|---|
+| One-arm pull-up, heavy | −10 kg help × 4 / side | −20 kg help |
+| One-arm pull-up, light | −17.5 kg help × 5 / side | −27.5 kg help |
+| Chest chin-up | +37.5 kg × 4 | +20 kg |
+| Max hang, 14 mm | +20 kg × 8 s | +5 kg |
+| Box squat | 100 kg × 8 | 85 kg |
+| RDL | 95 kg × 8 | 80 kg |
+| Overhead press | 55 kg × 4 | 45 kg |
+
+- **Week 1 must feel like RPE 7** (3 reps left). Too heavy → drop until it does.
+- **Too easy** and the shoulder is calm → add 2.5 kg (squat/RDL 5 kg) and shift the later weeks by the same amount.
+- For chin-ups, hangs and one-arm work, the 15% counts your bodyweight (85 kg) too.
+
+---
+
 ## How each week gets harder
 
-You keep the **same exercises** for all 4 weeks. You only change **how hard** the
-main lifts are. Effort is on the **RPE** scale (RPE 8 = 2 reps left in the tank).
+You keep the **same exercises** for all 4 weeks. Only the loads and sets below change.
+Effort is on the **RPE** scale (RPE 8 = 2 reps left in the tank).
 
 | | Week 1 | Week 2 | Week 3 | Week 4 (peak) | Week 5 (deload) |
 |---|---|---|---|---|---|
-| **Effort** | RPE 7 | RPE 8 | RPE 8–9 | RPE 9–10 | RPE 5–6 |
-| **Weighted pull-up load** | base | +2.5 kg | +5 kg | +7.5 kg | base −20% |
-| **Max hang load** (14 mm, Fri) | base | +2.5 kg | +5 kg | +7.5 kg | base −20% |
-| **Repeaters** (14 mm BW, Tue) | base sets | +1 set | +1 rep / set | +1 rep / set | half the sets |
-| **Skill holds** (planche / lock-off) | base time | +2 s | +4 s or harder lean | +6 s or next level | half the sets |
-| **Assisted OAP** | most help | less help | less help | least help / negatives | most help |
-| **Sets on main lifts** | as written | +0 | +1 set | +1 set | −half |
+| **Effort** | RPE 7 | RPE 8 | RPE 8–9 | RPE 9 | RPE 5–6 |
+| **One-arm pull-up, heavy** (Tue) | 3 × 4 · −20 kg | 4 × 4 · −17.5 kg | 4 × 4 · −15 kg | 4 × 3 · −12.5 kg | 2 × 3 · −25 kg |
+| **Chest chin-up** (Tue) | 3 × 5 · +20 kg | 4 × 5 · +22.5 kg | 4 × 4 · +25 kg | 4 × 4 · +27.5 kg | 2 × 5 · +15 kg |
+| **Box squat** (Tue) | 3 × 6 · 85 kg | 3 × 6 · 90 kg | 4 × 6 · 95 kg | 4 × 6 · 100 kg | 2 × 6 · 75 kg |
+| **Max hang, 14 mm** (Fri) | 3 × 8 s · +5 kg | 4 × 8 s · +7.5 kg | 4 × 8 s · +10 kg | 4 × 8 s · +12.5 kg | 2 × 8 s · bodyweight |
+| **L-sit → tuck planche** (Fri) | 3 × 2 | 3 × 2 | 3 × 3 | 3 × 3 | 2 × 1 |
+| **Overhead press** (Fri) | 3 × 5 · 45 kg | 3 × 5 · 47.5 kg | 4 × 5 · 47.5 kg | 4 × 4 · 50 kg | 2 × 5 · 40 kg |
+| **One-arm pull-up, light** (Fri) | 3 × 5 · −27.5 kg | 3 × 5 · −25 kg | 3 × 5 · −22.5 kg | 3 × 5 · −20 kg | 2 × 4 · −30 kg |
+| **RDL** (Fri) | 3 × 8 · 80 kg | 3 × 8 · 85 kg | 3 × 8 · 90 kg | 3 × 6 · 95 kg | 2 × 6 · 70 kg |
 
-After Week 5 deload → restart at Week 1 with **new, higher base numbers** (the loads
-and times you hit in Week 3–4 become your new baseline).
+One-arm sets are **per side**. "−20 kg" means 20 kg of help from a pulley or band; less help is harder.
 
----
+**Shoulder gate:** if left-shoulder pain rises from one week to the next, or goes above 3/10,
+do **not** move up on one-arm pull-ups, chin-ups, planche or overhead press. Repeat or drop a week.
 
-## 💪 Strength A — Pull day (Tuesday)
-
-Main goal: **one-arm pull-up**. Planche gets a light "skill" touch.
-
-| # | Exercise | Sets × Reps / Time | Rest | Video |
-|---|---|---|---|---|
-| 1 | Warm-up (wrists + shoulders) | 8 min | — | ↓ bottom |
-| 2 | **Weighted pull-up** (heavy, narrow grip) | 4 × 4–5 | 3 min | [Hörst — 5×5 Weighted Pull-Up Program](https://trainingforclimbing.com/weighted-pull-up-program-video/) |
-| 3 | **Archer pull-up** (or band-assisted archer) | 4 × 3–4 / side | 2–3 min | [How-To: Archer Pull-Up (5 Progressions)](https://www.youtube.com/watch?v=_LGLKUiQH5k) |
-| 4 | **One-arm negatives** (5–8 s lower) | 3 × 2 / side | 2–3 min | [Hooper's Beta — One-Arm Pullup, 16 Levels](https://www.youtube.com/watch?v=b5gp3QB3rMU) |
-| 5 | **One-arm lock-off holds** (top / 90°) | 3 × 5–8 s / side | 2 min | [Hooper's Beta — One-Arm Pullup, 16 Levels](https://www.youtube.com/watch?v=b5gp3QB3rMU) |
-| 6 | **Hangboard repeaters** (14 mm, bodyweight) — finger endurance | 3 × (7 s on / 3 s off) × 6 | 2–3 min | [Lattice — Bodyweight Repeaters Session](https://www.youtube.com/watch?v=P6F-vEE0D9w) |
-| 7 | **Planche lean** (skill, easy today) | 3 × 10–15 s | 90 s | [How To Planche Lean Correctly](https://www.youtube.com/watch?v=wKV5zVJTYBo) |
-| 8 | **Hammer curls** (elbow armour) | 3 × 10–12 | 90 s | [Dumbbell Hammer Curls — Technique](https://www.youtube.com/watch?v=4BRAf2BajWw) |
-| 9 | **Shoulder prehab block** | ~8 min | — | ↓ Physio |
-
-> **Repeaters are submaximal** (bodyweight only, leave 2–3 reps in reserve) and come
-> *after* the heavy one-arm work so they never steal it. If Monday was a hard limit-boulder
-> day and your fingers/elbows feel cooked, **drop the repeaters** — never stack max finger
-> work onto max one-arm pulling. Full protocol: [`knowledge/finger-strength.md`](knowledge/finger-strength.md).
+After the Week 5 deload → restart at Week 1 from the loads you **logged** in Week 3–4.
 
 ---
 
-## 💪 Strength B — Push / Planche day (Friday)
+## 💪 Strength A — Pull + squat (Tuesday)
 
-Main goal: **planche**. One-arm pull-up gets a light "skill" touch.
+Main goal: **one-arm pull-up**. Loads for this week are in the table above.
 
-| # | Exercise | Sets × Reps / Time | Rest | Video |
+| # | Exercise | Sets × Reps / Time (Week 1) | Rest | Video |
 |---|---|---|---|---|
 | 1 | Warm-up (wrists + shoulders) | 8 min | — | ↓ bottom |
-| 2 | **Weighted max hang** (14 mm, half-crimp, fresh) | 5 × 7–10 s near-max | 2–3 min | [Lattice — Max Finger Strength Hangs](https://www.youtube.com/watch?v=DFMGbHIewTs) |
-| 3 | **Planche lean** (heavy — push the lean) | 5 × 10–20 s | 2 min | [How To Planche Lean Correctly](https://www.youtube.com/watch?v=wKV5zVJTYBo) |
-| 4 | **Tuck planche hold** | 4 × 8–15 s | 2 min | [How To Tuck Planche](https://www.youtube.com/watch?v=M5il8Jpltt8) |
-| 5 | **Pseudo planche push-ups** | 4 × 6–8 | 2 min | [FitnessFAQs — Planche Push-Up Progressions](https://www.youtube.com/watch?v=TZ63httkob4) |
-| 6 | **Scapular protraction push-ups** | 3 × 12–15 | 90 s | [Serratus / Scapular Protraction](https://www.youtube.com/watch?v=1uQxbgwA7-0) |
-| 7 | **One-arm scapular pulls** (skill, easy) | 3 × 5 / side | 90 s | [Hörst — Scapular Pull-Up](https://www.youtube.com/watch?v=6P9r0UAdwXM) |
-| 8 | **Hollow-body hold** (core for planche) | 3 × 20–30 s | 60 s | [Hollow Body Hold Progressions](https://www.youtube.com/watch?v=HAfUt2Cco74) |
-| 9 | **Shoulder prehab block** | ~8 min | — | ↓ Physio |
+| 2 | **One-arm pull-up, assisted** (heavy) | 3 × 4 / side · −20 kg | 3 min | [Assisted one hand ring pull up](https://www.youtube.com/shorts/-tU_6jcFBPQ) |
+| 3 | **Chest chin-up, weighted** | 3 × 5 · +20 kg | 3 min | [Proper Chin-Up Form](https://www.youtube.com/watch?v=mRy9m2Q9_1I) |
+| 4 | **Barbell box squat** | 3 × 6 · 85 kg | 2–3 min | [How to Box Squat PROPERLY!](https://www.youtube.com/watch?v=nBc_2Jyp3tM) |
+| 5 | **Single-arm row** | 3 × 10 / side · RPE 8 | 90 s | [Single Arm Ring Rows](https://www.youtube.com/watch?v=w4Jhh82Ilos) |
+| 6 | **Hammer curls** (elbow armour) | 3 × 10–12 · RPE 8 | 90 s | [Dumbbell Hammer Curls — Technique](https://www.youtube.com/watch?v=4BRAf2BajWw) |
+| 7 | **Shoulder prehab block** | ~8 min | — | ↓ Physio |
 
-> **Max hangs go first, while fingers are fresh** — that's the only way the load is real.
-> They live here (the push day) so the heaviest finger work stays **off** the Tuesday
-> one-arm day and isn't back-to-back with Monday's limit bouldering. Progress by adding
-> weight, not by shrinking the edge. Full protocol: [`knowledge/finger-strength.md`](knowledge/finger-strength.md).
+> If Monday's climbing left your fingers or elbows sore, use Friday's lighter one-arm load today.
+
+---
+
+## 💪 Strength B — Push + hinge (Friday)
+
+Main goal: **fingers and planche skill** while fresh, then pressing and hinging.
+
+| # | Exercise | Sets × Reps / Time (Week 1) | Rest | Video |
+|---|---|---|---|---|
+| 1 | Warm-up (wrists + shoulders) | 8 min | — | ↓ bottom |
+| 2 | **Weighted max hang** (14 mm, half-crimp) | 3 × 8 s · +5 kg | 3 min | [Hangboard Edge Hang — Half Crimp](https://www.youtube.com/watch?v=gY6AwopLSJc) |
+| 3 | **L-sit → tuck planche** (3 s in each position) | 3 × 2 | 2 min | [L sit to PLANCHE tuck](https://www.youtube.com/shorts/VGMQb0fyaHA) |
+| 4 | **Barbell overhead press** | 3 × 5 · 45 kg | 2–3 min | [How to do a Barbell Overhead Press](https://www.youtube.com/watch?v=cGnhixvC8uA) |
+| 5 | **One-arm pull-up, assisted** (light) | 3 × 5 / side · −27.5 kg | 2 min | [Assisted one hand ring pull up](https://www.youtube.com/shorts/-tU_6jcFBPQ) |
+| 6 | **Barbell RDL** | 3 × 8 · 80 kg | 2–3 min | [RDL Tutorial: 3 Simple Steps](https://www.youtube.com/shorts/5rIqP63yWFg) |
+| 7 | **Advanced tuck front-lever raises** | 3 × 4 · RPE 8 | 2 min | [Advanced Tuck Front lever raises](https://www.youtube.com/shorts/GQsm9V5L5LA) |
+| 8 | **Shoulder prehab block** | ~8 min | — | ↓ Physio |
+
+> **Paused this cycle:** weighted dips, heavy chin-up holds, one-arm lock-offs and planche push-ups.
+> They load the front shoulder hardest. They can return after a full cycle with shoulder pain at 3/10 or less.
 
 ---
 
@@ -96,31 +114,27 @@ Keep climbing — it's training. Just give the two days different jobs.
 
 | Day | Job | How |
 |---|---|---|
-| **Mon** | **Power / limit** | After warm-up: hard problems at/near your max (V5–V7). Long rests (2–4 min). 60–90 min. Quality over quantity. |
-| **Thu** | **Volume / technique** | Moderate problems (V3–V5), focus on movement, footwork, flow. More climbing, shorter rests. 60–90 min. |
+| **Mon** | **Power / limit** | After warm-up: hard problems at/near your max (V5–V7). Long rests (3–4 min). 60–90 min. Quality over quantity. |
+| **Thu** | **Volume / technique** | Moderate problems (V3–V5), focus on movement, footwork, flow. 60–90 min. Then core, below. |
 
-- **Light shoulder warm-up before every session** (it's part of the 8-min warm-up).
-- **No hangboard on climbing days.** Dedicated finger work (max hang, repeaters) now lives on the two strength days — see Tue & Fri. This keeps max finger work off the limit-boulder days so fingers and elbow tendons aren't loaded hard back-to-back.
+| Thursday core | Sets × Reps | Rest | Video |
+|---|---|---|---|
+| **Toes to bar** | 3 × 8–10 | 90 s | [Toes to bar](https://youtube.com/shorts/sb_4AzNl-3g) |
+| **Oblique knee raises** | 3 × 10 | 60 s | [Obliques knee raises](https://youtube.com/shorts/KTK6hK755bo) |
+
+- **No hangboard on climbing days.** The max hang is on Friday only.
 
 ---
 
-## 🤏 Finger strength — hangboard (two days/week, at home)
+## 🤏 Finger strength — one hangboard day
 
-Long-term goal: **a one-hand hang on a 20 mm edge, both sides.** That's a big finger-strength
-jump from where you are (two-hand +20 kg on 14 mm), so it's a slow, patient build that
-feeds straight into the one-arm pull-up.
+Long-term goal: **a one-hand hang on a 20 mm edge, both sides.**
 
-| Day | Session | What | Why here |
-|---|---|---|---|
-| **Fri** (Strength B) | **Weighted max hang** — 14 mm | 5 × 7–10 s near-max, 2–3 min rest | Heaviest finger work, done **fresh** on a push day — clear of the Tue one-arm day and Mon limit boulder |
-| **Tue** (Strength A) | **Repeaters** — 14 mm, bodyweight | 3 × (7 s on / 3 s off) × 6, 2–3 min rest | Submaximal capacity work; a finisher that won't steal the one-arm pulling |
+- **Friday max hang** builds the strength. Two bouldering days are the rest of the finger work.
+- **Progress by load** (about 2.5 kg a week), not by a smaller edge.
+- **Elbow rule:** inner-elbow or finger-tendon ache → cut load, never push through.
 
-- **One edge, two jobs:** max hangs build raw strength; repeaters build tissue capacity.
-- **Progress max hangs by load** (the wave adds ~2.5 kg/week), repeaters by adding a rep or set.
-- **Path to the 20 mm one-hander:** two-hand max hang → assisted one-hand (feet / pulley) → one-hand. Don't chase the one-arm hang until two-hand max hangs feel easy.
-- **Elbow rule:** medial-elbow or finger-tendon ache → cut load, never push through. Same tissue the one-arm work hammers.
-
-Full protocol, progressions, and the one-hand pathway: [`knowledge/finger-strength.md`](knowledge/finger-strength.md).
+Full protocol and the one-hand pathway: [`knowledge/finger-strength.md`](knowledge/finger-strength.md).
 
 ---
 
@@ -135,6 +149,9 @@ planche needs — it does double duty. Keep it light and pain-free.
 | Prone Y-T-W raises (light/no weight) | 2 × 10 each | [Hooper's Beta](https://www.youtube.com/watch?v=G-_WiyE9HDg) |
 | Serratus wall slides / scap push-ups | 2 × 12 | [link](https://www.youtube.com/watch?v=1uQxbgwA7-0) |
 | Face pulls (band) | 2 × 15 | — |
+
+> **Not medical advice.** The left front shoulder is not diagnosed. See a physiotherapist,
+> ideally one who works with climbers, before you load it hard. Stop on sharp pain.
 
 Full protocol + diagnosis guidance: [`knowledge/shoulder-physio.md`](knowledge/shoulder-physio.md).
 
@@ -158,13 +175,13 @@ You lose fat in the **kitchen**, keep muscle in the **gym**. No running required
 |---|---|---|
 | Wrists (~3 min) | Wrist rocks, rotations, floor prep | [Wrist prep](https://www.youtube.com/watch?v=f-0nbNhNu6s) |
 | Shoulders (~3 min) | Band dislocates, ER/IR, scap circles | [Shoulder warm-up](https://www.youtube.com/watch?v=W-N2Vp_7obs) |
-| Activate (~2 min) | Scap pulls on bar + a few easy planche leans | — |
+| Activate (~2 min) | Scap pulls on bar + light sets of the first lift | — |
 
 ---
 
 ### Rules of thumb
 - **Pain-first rule:** front-shoulder pain above ~3/10 → stop that exercise, do the prehab, see the physio notes.
 - **Skill before grind:** do planche/one-arm skill work *fresh*, early in the session.
-- **Don't stack fingers:** max hangs live on Friday, repeaters stay submaximal on Tuesday, and a hard limit-boulder Monday means **lighten or skip** Tuesday's repeaters — never run max finger + max one-arm pulling on back-to-back days.
+- **Don't stack fingers:** max hangs stay on Friday, never the day before or after a limit-boulder day.
 - **Log every session** in [`tracking/`](tracking/) so next cycle starts from real numbers.
 - Two heavy days + two climbing days is plenty — **more is not better** when the goal is one-arm pull-up and planche.

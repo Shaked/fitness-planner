@@ -107,8 +107,8 @@
       "short": "Plan rebuild",
       "title": "feat(plan): rebuild PLAN.md as the next training cycle, reconciled with the real spreadsheet program",
       "state": "open",
-      "status": "blocked",
-      "summary": "Rewrite PLAN.md as the next cycle seeded from real end-state numbers. BLOCKED on Shaked's three gates: days/week (profile says 4–5, reality was 6), planche priority, and who programs going forward (coach vs this repo).",
+      "status": "in-review",
+      "summary": "PLAN.md rebuilt as a 4-day cycle. Week 1 starts about 15% below the best logged 2025 lifts; planche keeps one gated skill slot. Waits for Shaked's review.",
       "agents": "workout-coach + pro-trainer skill (opus) → physio-advisor review",
       "demo": "plan"
     },

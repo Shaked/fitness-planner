@@ -31,10 +31,11 @@ left-shoulder flag (see `shoulder-physio.md`).
 ## Programming notes
 - **Straight arms always.** Bent arms turn it into a different (easier, less useful) hold.
 - **Protract and depress** the scapula — the serratus work in the prehab block builds this.
-- Planche is the **Friday main lift** (trained heavy/fresh); light skill touch isn't needed
-  on Tuesday — instead Tuesday's planche lean is kept easy so the front shoulder isn't
-  hammered two days running.
-- Progress by **increasing lean / opening the tuck / adding hold time**, ~1 step per week.
+- This cycle planche has **one skill slot, on Friday**: L-sit → tuck planche, 3 s in each
+  position. The last log (Sep 2025) was 3, 3, 2, 2, 0 reps, so it starts at 3 × 2.
+- Progress by **adding reps, then hold time, then opening the tuck**, ~1 step per week, and only
+  when the shoulder gate in `training-principles.md` §2 allows it.
+- Planche leans and pseudo planche push-ups are paused until a cycle ends with a calm shoulder.
 
 ## Shoulder caution (important)
 - Planche leans put large load on the **anterior shoulder + long head of biceps** — exactly

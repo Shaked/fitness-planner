@@ -14,29 +14,17 @@ the exact grip + connective-tissue tolerance the one-arm pull-up also needs.
 - **Bodyweight Repeaters — Intermediate Hangboard Session (Lattice Training):** https://www.youtube.com/watch?v=P6F-vEE0D9w
 - **Hooper's Beta — Hangboarding Routine (climbing physiotherapist):** https://www.hoopersbeta.com/library/hangboarding-routine-training-for-climbing
 
-## The two sessions
+## The session: weighted max hang — Friday (Strength B)
+- **What:** 14 mm edge, half-crimp, **3–4 × 8 s**, **3 min** rest between hangs.
+- **Where & why:** done **first, on fresh fingers**. Friday keeps the heaviest finger work clear
+  of Tuesday's heavy one-arm pulling and Monday's limit bouldering.
+- **Load:** the week table in `../PLAN.md`. The best logged hang is +20 kg × 8 s (Sep 2025).
+- **Progress by load**, ~2.5 kg/week. Keep the **20 mm edge as the goal**, but train strength
+  on the **14 mm**: strength on the smaller edge transfers to the bigger one.
 
-### 1. Weighted max hang — Friday (Strength B / push day)
-- **What:** 14 mm edge, half-crimp or open-hand, **5 × 7–10 s** at a near-max load,
-  **2–3 min** rest between hangs.
-- **Where & why:** done **first, on fresh fingers** (a max hang on tired fingers is just
-  a sub-max hang). It lives on the **push day** so the heaviest finger work is clear of
-  the Tuesday one-arm pulling and is **not** back-to-back with Monday's limit bouldering.
-- **Load:** pick a weight where the last 1–2 seconds of a 10 s hang are genuinely hard
-  (≈ RPE 8–9). It will start above bodyweight given his +20 kg base.
-- **Progress by load**, ~2.5 kg/week across the wave (see `../PLAN.md` progression table).
-  Keep the **20 mm edge as the goal**, but train strength on the **14 mm** — strength on
-  the smaller edge transfers down to the bigger one.
-
-### 2. Repeaters — Tuesday (Strength A / pull day)
-- **What:** 14 mm edge, **bodyweight only** (no added weight at this stage),
-  **3 × (7 s on / 3 s off) × 6**, **2–3 min** rest between sets.
-- **Where & why:** a **submaximal finisher** *after* the heavy one-arm work, so it never
-  steals the priority pulling. Bodyweight on 14 mm is well under his max, so it trains
-  **capacity and tissue tolerance**, not peak strength.
-- **Leave 2–3 reps in reserve.** If the last set would be a grind, stop — this is volume,
-  not a max-out.
-- **Progress** by adding a rep per set, then a set, before ever adding weight.
+**Repeaters are paused this cycle.** Two bouldering days already give the finger volume, and the
+2025 cycles did not use them. To bring them back: 14 mm, bodyweight, 3 × (7 s on / 3 s off) × 6,
+after the one-arm work, with 2–3 reps in reserve.
 
 ## Path to the one-hand 20 mm hang
 A patient ladder — only move up when the current step feels easy and pain-free:
@@ -55,11 +43,9 @@ one-arm load on the finger pulleys and medial elbow is the limiter, not motivati
 Avoid loading **max finger work + max one-arm pulling on back-to-back days** — it's the
 fastest route to a cranky medial elbow or finger-pulley tweak. Concretely:
 - Max hang → **Friday only** (away from the Tuesday one-arm day and the Monday limit boulder).
-- Repeaters → **Tuesday**, but **submaximal**; if Monday was a hard limit-boulder session
-  and fingers/elbows feel cooked, **drop them**.
-- This is the same concern flagged in review of the original plan (an optional Monday
-  max hang stacked into Tuesday's heavy one-arm pulling) — the dedicated days are placed
-  specifically to resolve it. See `training-principles.md` §4.
+- The one-arm work on Friday is the **light** version and comes after the hang.
+- Fingers or elbows sore after Monday → Tuesday uses the light one-arm load.
+  See `training-principles.md` §4.
 
 ## Watch-outs
 - **Half-crimp, not full-crimp** for loaded hangs — full-crimp adds pulley risk for little
