@@ -1,6 +1,6 @@
 # Goal: One-Arm Pull-Up (OAP)
 
-Best logged: chest chin-up **+37.5 kg × 4** (~1.44× BW) and an assisted one-arm pull-up with
+Best repeatable, logged: chest chin-up **+37.5 kg × 4** (~1.44× BW) and an assisted one-arm pull-up with
 **−10 kg × 4** per side (Sep 2025). The OAP gap is **the last 10 kg of help, the lock-off range,
 and elbow/biceps tendon tolerance**.
 
@@ -24,7 +24,8 @@ and elbow/biceps tendon tolerance**.
 ## Programming notes
 - Heavy assisted OAP goes **first on Tuesday**; a light version follows the max hang on Friday.
 - Archer pull-ups, negatives and lock-offs are paused this cycle; see `training-principles.md` §6.
-- **Elbow armour is non-negotiable:** hammer curls / pronated curls 2–3×/week. The OAP's
+- **Elbow armour is non-negotiable:** hammer curls every week (once a week in this
+  4-day cycle; a second light set of curls on a rest day is fine). The OAP's
   most common injury is medial-elbow / brachialis from the bent-arm load — ramp slowly.
 - Progress by **removing assistance**, not by chasing reps.
 - Re-test on deload weeks: the least help that allows 3 clean reps per side.

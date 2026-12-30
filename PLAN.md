@@ -26,9 +26,9 @@ week, then you start the cycle again with slightly better numbers.
 
 ## Before you start: check the loads
 
-The last logged session is from **September 2025**. So Week 1 starts about **15% below your best logged lifts**, and builds back towards them.
+The last logged session is from **September 2025**. So Week 1 starts about **15% below your best repeatable lifts**, and builds back towards them.
 
-| Lift | Best logged (2025) | Week 1 |
+| Lift | Best repeatable (logged 2025) | Week 1 |
 |---|---|---|
 | One-arm pull-up, heavy | −10 kg help × 4 / side | −20 kg help |
 | One-arm pull-up, light | −17.5 kg help × 5 / side | −27.5 kg help |
@@ -39,7 +39,8 @@ The last logged session is from **September 2025**. So Week 1 starts about **15%
 | Overhead press | 55 kg × 4 | 45 kg |
 
 - **Week 1 must feel like RPE 7** (3 reps left). Too heavy → drop until it does.
-- **Too easy** and the shoulder is calm → add 2.5 kg (squat/RDL 5 kg) and shift the later weeks by the same amount.
+- **Too easy?** Add 5 kg to squat or RDL only. For everything that loads the shoulder or elbow, the table is a **ceiling**.
+- **Trained since then?** These loads may be too low. Log your recent numbers, and the table gets reset from them.
 - For chin-ups, hangs and one-arm work, the 15% counts your bodyweight (85 kg) too.
 
 ---
@@ -52,10 +53,10 @@ Effort is on the **RPE** scale (RPE 8 = 2 reps left in the tank).
 | | Week 1 | Week 2 | Week 3 | Week 4 (peak) | Week 5 (deload) |
 |---|---|---|---|---|---|
 | **Effort** | RPE 7 | RPE 8 | RPE 8–9 | RPE 9 | RPE 5–6 |
-| **One-arm pull-up, heavy** (Tue) | 3 × 4 · −20 kg | 4 × 4 · −17.5 kg | 4 × 4 · −15 kg | 4 × 3 · −12.5 kg | 2 × 3 · −25 kg |
-| **Chest chin-up** (Tue) | 3 × 5 · +20 kg | 4 × 5 · +22.5 kg | 4 × 4 · +25 kg | 4 × 4 · +27.5 kg | 2 × 5 · +15 kg |
+| **One-arm pull-up, heavy** (Tue) | 3 × 4 · −20 kg | 3 × 4 · −17.5 kg | 4 × 4 · −15 kg | 4 × 3 · −12.5 kg | 2 × 3 · −25 kg |
+| **Chest chin-up** (Tue) | 3 × 5 · +20 kg | 3 × 5 · +22.5 kg | 4 × 4 · +25 kg | 4 × 4 · +27.5 kg | 2 × 5 · +15 kg |
 | **Box squat** (Tue) | 3 × 6 · 85 kg | 3 × 6 · 90 kg | 4 × 6 · 95 kg | 4 × 6 · 100 kg | 2 × 6 · 75 kg |
-| **Max hang, 14 mm** (Fri) | 3 × 8 s · +5 kg | 4 × 8 s · +7.5 kg | 4 × 8 s · +10 kg | 4 × 8 s · +12.5 kg | 2 × 8 s · bodyweight |
+| **Max hang, 14 mm** (Fri) | 3 × 8 s · +5 kg | 3 × 8 s · +7.5 kg | 4 × 8 s · +10 kg | 4 × 8 s · +12.5 kg | 2 × 8 s · bodyweight |
 | **L-sit → tuck planche** (Fri) | 3 × 2 | 3 × 2 | 3 × 3 | 3 × 3 | 2 × 1 |
 | **Overhead press** (Fri) | 3 × 5 · 45 kg | 3 × 5 · 47.5 kg | 4 × 5 · 47.5 kg | 4 × 4 · 50 kg | 2 × 5 · 40 kg |
 | **One-arm pull-up, light** (Fri) | 3 × 5 · −27.5 kg | 3 × 5 · −25 kg | 3 × 5 · −22.5 kg | 3 × 5 · −20 kg | 2 × 4 · −30 kg |
@@ -63,8 +64,18 @@ Effort is on the **RPE** scale (RPE 8 = 2 reps left in the tank).
 
 One-arm sets are **per side**. "−20 kg" means 20 kg of help from a pulley or band; less help is harder.
 
-**Shoulder gate:** if left-shoulder pain rises from one week to the next, or goes above 3/10,
-do **not** move up on one-arm pull-ups, chin-ups, planche or overhead press. Repeat or drop a week.
+**Row, curls and prehab** follow the week's effort. In Week 5: 2 sets each, and easy climbing only.
+
+### Shoulder gate — read it before every session
+
+It covers one-arm pull-ups, chin-ups, max hangs, planche, overhead press and limit bouldering.
+
+| Left front shoulder | Do |
+|---|---|
+| Pain 3/10 or less, and settled by next morning | Start, or move up a week |
+| Pain rising from week to week | Repeat the week |
+| Above 3/10, sharp, or worse next morning | Stop that exercise; go back a week once it is calm |
+| Night pain, weakness, a loose feeling, or pain for more than 2–3 weeks | Stop the list above; see a physiotherapist first |
 
 After the Week 5 deload → restart at Week 1 from the loads you **logged** in Week 3–4.
 
@@ -80,8 +91,8 @@ Main goal: **one-arm pull-up**. Loads for this week are in the table above.
 | 2 | **One-arm pull-up, assisted** (heavy) | 3 × 4 / side · −20 kg | 3 min | [Assisted one hand ring pull up](https://www.youtube.com/shorts/-tU_6jcFBPQ) |
 | 3 | **Chest chin-up, weighted** | 3 × 5 · +20 kg | 3 min | [Proper Chin-Up Form](https://www.youtube.com/watch?v=mRy9m2Q9_1I) |
 | 4 | **Barbell box squat** | 3 × 6 · 85 kg | 2–3 min | [How to Box Squat PROPERLY!](https://www.youtube.com/watch?v=nBc_2Jyp3tM) |
-| 5 | **Single-arm row** | 3 × 10 / side · RPE 8 | 90 s | [Single Arm Ring Rows](https://www.youtube.com/watch?v=w4Jhh82Ilos) |
-| 6 | **Hammer curls** (elbow armour) | 3 × 10–12 · RPE 8 | 90 s | [Dumbbell Hammer Curls — Technique](https://www.youtube.com/watch?v=4BRAf2BajWw) |
+| 5 | **Single-arm row** | 3 × 10 / side · RPE 7 | 90 s | [Single Arm Ring Rows](https://www.youtube.com/watch?v=w4Jhh82Ilos) |
+| 6 | **Hammer curls** (elbow armour) | 3 × 10–12 · RPE 7 | 90 s | [Dumbbell Hammer Curls — Technique](https://www.youtube.com/watch?v=4BRAf2BajWw) |
 | 7 | **Shoulder prehab block** | ~8 min | — | ↓ Physio |
 
 > If Monday's climbing left your fingers or elbows sore, use Friday's lighter one-arm load today.
@@ -100,11 +111,10 @@ Main goal: **fingers and planche skill** while fresh, then pressing and hinging.
 | 4 | **Barbell overhead press** | 3 × 5 · 45 kg | 2–3 min | [How to do a Barbell Overhead Press](https://www.youtube.com/watch?v=cGnhixvC8uA) |
 | 5 | **One-arm pull-up, assisted** (light) | 3 × 5 / side · −27.5 kg | 2 min | [Assisted one hand ring pull up](https://www.youtube.com/shorts/-tU_6jcFBPQ) |
 | 6 | **Barbell RDL** | 3 × 8 · 80 kg | 2–3 min | [RDL Tutorial: 3 Simple Steps](https://www.youtube.com/shorts/5rIqP63yWFg) |
-| 7 | **Advanced tuck front-lever raises** | 3 × 4 · RPE 8 | 2 min | [Advanced Tuck Front lever raises](https://www.youtube.com/shorts/GQsm9V5L5LA) |
-| 8 | **Shoulder prehab block** | ~8 min | — | ↓ Physio |
+| 7 | **Shoulder prehab block** | ~8 min | — | ↓ Physio |
 
-> **Paused this cycle:** weighted dips, heavy chin-up holds, one-arm lock-offs and planche push-ups.
-> They load the front shoulder hardest. They can return after a full cycle with shoulder pain at 3/10 or less.
+> **Paused this cycle:** weighted dips, heavy chin-up holds, one-arm lock-offs, planche push-ups and
+> front-lever work. They load the front shoulder and biceps most, or make the day too long. They can return after a full cycle with shoulder pain at 3/10 or less.
 
 ---
 
@@ -114,8 +124,8 @@ Keep climbing — it's training. Just give the two days different jobs.
 
 | Day | Job | How |
 |---|---|---|
-| **Mon** | **Power / limit** | After warm-up: hard problems at/near your max (V5–V7). Long rests (3–4 min). 60–90 min. Quality over quantity. |
-| **Thu** | **Volume / technique** | Moderate problems (V3–V5), focus on movement, footwork, flow. 60–90 min. Then core, below. |
+| **Mon** | **Power / limit** | After warm-up: hard problems at/near your max (V5–V7). Long rests (3–4 min). 60–90 min. Quality over quantity. **Weeks 1–2: stop at V5**, because heavy one-arm work follows on Tuesday. |
+| **Thu** | **Volume / technique** | Moderate problems (V3–V5), focus on movement, footwork, flow. 60–75 min, and save your fingers for Friday. Then core, below. |
 
 | Thursday core | Sets × Reps | Rest | Video |
 |---|---|---|---|
@@ -145,9 +155,9 @@ planche needs — it does double duty. Keep it light and pain-free.
 
 | Exercise | Sets × Reps | Video |
 |---|---|---|
-| Band external rotation (elbow at side) | 2 × 15 | [Hooper's Beta](https://www.youtube.com/watch?v=qv9nQhyuKzk) |
-| Prone Y-T-W raises (light/no weight) | 2 × 10 each | [Hooper's Beta](https://www.youtube.com/watch?v=G-_WiyE9HDg) |
-| Serratus wall slides / scap push-ups | 2 × 12 | [link](https://www.youtube.com/watch?v=1uQxbgwA7-0) |
+| Band external rotation (elbow at side) | 2 × 15 | [Top 6 Exercises for Rotator Cuffs](https://www.youtube.com/watch?v=qv9nQhyuKzk) |
+| Prone Y-T-W raises (light/no weight) | 2 × 10 each | [Effective 10-Minute Rotator Cuff Training for Climbers](https://www.youtube.com/watch?v=G-_WiyE9HDg) |
+| Serratus wall slides / scap push-ups | 2 × 12 | [Correcting Scapula Protraction](https://www.youtube.com/watch?v=1uQxbgwA7-0) |
 | Face pulls (band) | 2 × 15 | — |
 
 > **Not medical advice.** The left front shoulder is not diagnosed. See a physiotherapist,

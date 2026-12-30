@@ -92,7 +92,7 @@ Load reduced to ~70–75% of peak; all sets ≥ 3 RIR.
 |---|---|
 | Max hang 14 mm | +20 kg × 8 s (deload) |
 | One-arm pull-up assisted (D1) | −10 kg × 4 (W4 peak) |
-| Chest chin-up | +40 kg × 5 (W4) |
+| Chest chin-up | +35 kg × 3 (W4); best +40 kg × 3 (W1) |
 | BB box back squat | 100 kg × 8 (W4) |
 | BB RDL | 85 kg × 8 (W3) |
 | BB OHP | 50 kg × 5 (W4 — reps dropped late sets) |

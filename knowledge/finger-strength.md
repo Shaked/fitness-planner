@@ -16,7 +16,8 @@ the exact grip + connective-tissue tolerance the one-arm pull-up also needs.
 
 ## The session: weighted max hang — Friday (Strength B)
 - **What:** 14 mm edge, half-crimp, **3–4 × 8 s**, **3 min** rest between hangs.
-- **Where & why:** done **first, on fresh fingers**. Friday keeps the heaviest finger work clear
+- **Where & why:** done **first**, before anything else tires the fingers. Thursday's climbing stays
+  moderate for this reason; it is a compromise of the 4-day week. Friday keeps the heaviest finger work clear
   of Tuesday's heavy one-arm pulling and Monday's limit bouldering.
 - **Load:** the week table in `../PLAN.md`. The best logged hang is +20 kg × 8 s (Sep 2025).
 - **Progress by load**, ~2.5 kg/week. Keep the **20 mm edge as the goal**, but train strength
@@ -44,6 +45,7 @@ Avoid loading **max finger work + max one-arm pulling on back-to-back days** —
 fastest route to a cranky medial elbow or finger-pulley tweak. Concretely:
 - Max hang → **Friday only** (away from the Tuesday one-arm day and the Monday limit boulder).
 - The one-arm work on Friday is the **light** version and comes after the hang.
+- Monday limit bouldering before Tuesday's one-arm day is the other compromise: Weeks 1–2 stop at V5.
 - Fingers or elbows sore after Monday → Tuesday uses the light one-arm load.
   See `training-principles.md` §4.
 

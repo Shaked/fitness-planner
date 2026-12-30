@@ -21,16 +21,17 @@
 2. **Add time** to isometric holds (planche, lock-offs).
 3. **Add load** to weighted pull-ups (~2.5 kg steps).
 4. **Add a set** to main lifts in W3–W4.
-Add ~1 lever per week on a given exercise. Exception: the first weeks back from the 15% reset
-in `../PLAN.md`, where load and one set can rise together while the load is below the logged best.
+Add ~1 lever per week on a given exercise. After a break, sets stay the same in Weeks 1–2 and
+one set is added in Week 3: the loads are still below the logged best, but tendons adapt slowly.
 
-**Shoulder gate:** never advance one-arm pull-ups, chin-ups, planche or overhead press while
-logged left-shoulder pain rises week to week or is above 3/10. Repeat the week or go back one.
+**Shoulder gate:** the table in `../PLAN.md` decides whether one-arm pull-ups, chin-ups, max hangs,
+planche, overhead press and limit bouldering start, move up, repeat or stop. It wins over RPE.
 
 ## 3. Autoregulation (RPE)
 - RPE 7 = 3 reps in reserve, RPE 8 = 2, RPE 9 = 1, RPE 10 = none.
 - If sleep/stress is bad, train to the **prescribed RPE**, not the prescribed number —
   the RPE is the real instruction, the kg/seconds are just a guide.
+- On the shoulder-gated lifts, RPE may **lower** a load but never raise it above the week table.
 
 ## 4. Why this split (4 days, 2 climbing)
 - Goals OAP + planche are **high-skill max-strength** feats → need frequency + freshness.
@@ -42,7 +43,8 @@ logged left-shoulder pain rises week to week or is above 3/10. Repeat the week o
   limit bouldering leaves fingers or elbows sore, Tuesday uses the light one-arm load.
   Details: `finger-strength.md`.
 - Four days replace the six of the 2025 cycles, so squat, RDL and overhead press share the
-  two strength days, and weighted dips, chin-up holds and lock-offs are paused.
+  two strength days, and weighted dips, chin-up holds, lock-offs and front-lever
+  work are paused.
 
 ## 5. Recovery & connective tissue
 - OAP and planche stress **tendons** (elbow, biceps, anterior shoulder) which adapt
@@ -53,7 +55,8 @@ logged left-shoulder pain rises week to week or is above 3/10. Repeat the week o
 
 ## 6. How to evolve the program over cycles
 - When the tuck planche holds 3 × 3 clean reps with a calm shoulder, add a second planche slot.
-- When heavy assisted one-arm pull-ups pass the 2025 best (−10 kg × 4), add **one-arm
+- When heavy assisted one-arm pull-ups pass the 2025 level (−10 kg × 4) and the shoulder stayed
+  at 3/10 or less for the full cycle, add **one-arm
   negatives**, then **lock-offs**, one at a time.
 - Re-test benchmarks every deload week (see `../tracking/`).
 - Only add the optional **Day 5** when the 4-day week feels fully recovered.

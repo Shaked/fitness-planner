@@ -11,7 +11,16 @@ next block's baselines, so be honest about load, time, and assistance.
 | Avg sleep | |
 | Avg daily protein (g) | |
 | Avg daily steps | |
-| Left shoulder pain (0–10) | |
+| Left shoulder pain (0–10) | *(the week's highest)* |
+
+**Shoulder pain per session (0–10)**
+
+| Session | During | Next morning |
+|---|---|---|
+| Mon boulder | | |
+| Tue strength A | | |
+| Thu boulder | | |
+| Fri strength B | | |
 
 ## Tuesday — Strength A (pull + squat)
 | Exercise | Prescribed | Done (load × reps / time) | RPE | Notes |
@@ -31,7 +40,6 @@ next block's baselines, so be honest about load, time, and assistance.
 | Overhead press | | | | |
 | One-arm pull-up assisted (light) | | | | |
 | RDL | | | | |
-| Advanced tuck front-lever raises | 3 × 4 | | | |
 | Shoulder prehab | done? | | | |
 
 ## Climbing

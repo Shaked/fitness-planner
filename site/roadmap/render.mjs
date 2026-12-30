@@ -90,8 +90,8 @@ const DEMOS = {
     and the athlete profile was reset from wishful to actual:</p>
     <table class="rm-table"><thead><tr><th>Benchmark</th><th>profile said</th><th>reality (imported)</th></tr></thead>
     <tbody>
-      <tr><td>Weighted chin-up</td><td>+30 kg</td><td class="rm-up">+40 kg × 4</td></tr>
-      <tr><td>Max hang 14 mm</td><td>+20 kg</td><td class="rm-up">+22.5 kg × 8 s</td></tr>
+      <tr><td>Weighted chin-up</td><td>+30 kg</td><td class="rm-up">+37.5 kg × 4</td></tr>
+      <tr><td>Max hang 14 mm</td><td>+20 kg</td><td class="rm-up">+20 kg × 8 s</td></tr>
       <tr><td>One-arm pull-up</td><td>—</td><td class="rm-up">assisted −7.5 kg × 3</td></tr>
       <tr><td>Box squat / RDL</td><td>—</td><td class="rm-up">100 kg / 100 kg</td></tr>
       <tr><td>Climbing</td><td>V6 project</td><td class="rm-up">V6 sends ×3 🎉</td></tr>
@@ -118,7 +118,7 @@ const DEMOS = {
       <tr><td>Weighted dips +20 kg</td><td><span class="rm-chip rm-y">yellow</span></td><td>pain ≤2/10, no depth past 90°</td></tr>
       <tr><td>Chin-up iso +40 kg</td><td><span class="rm-chip rm-y">yellow</span></td><td>ramp +5 kg/cycle max</td></tr>
       <tr><td>OAP negatives</td><td><span class="rm-chip rm-g">green</span></td><td>as programmed</td></tr>
-      <tr><td>L-sit → tuck planche</td><td><span class="rm-chip rm-r">red</span></td><td>substitute until pain-free 2 wks</td></tr>
+      <tr><td>L-sit → tuck planche</td><td><span class="rm-chip rm-r">red</span></td><td>only at pain ≤3/10; one slot a week</td></tr>
     </tbody></table>
     <p class="rm-caption"><b>Shoulder gate:</b> flagged loads never advance while pain trends up. Not medical advice — see a physio.</p>`,
 

@@ -52,7 +52,7 @@
       "title": "docs(tracking): import real training history from coach spreadsheet (Cycles 1–2) + reset baselines",
       "state": "closed",
       "status": "done",
-      "summary": "The real coach-spreadsheet program (2 cycles, 10 weeks, 6 days/week) transcribed into tracking/history/ with every logged result, and athlete-profile.md benchmarks reset to reality (+40kg chin-up, +22.5kg hang, OAP at −7.5kg). Merged as PR #32.",
+      "summary": "The real coach-spreadsheet program (2 cycles, 10 weeks, 6 days/week) transcribed into tracking/history/ with every logged result, and athlete-profile.md benchmarks reset to reality (+37.5kg chin-up, +20kg hang, OAP at −10kg). Merged as PR #32.",
       "agents": "progress-tracker → workout-coach sanity pass",
       "demo": "history"
     },
