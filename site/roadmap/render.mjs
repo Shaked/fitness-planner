@@ -579,6 +579,7 @@ export function buildRoadmap(DIST, { version = 'dev', builtAt = '' } = {}) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>Roadmap — Shaked's Fitness Platform</title>
+<script src="/nav.js" defer></script>
 <link rel="stylesheet" href="../styles.css">
 <style>${CSS}</style>
 </head>
