@@ -514,9 +514,8 @@ export function handleGetStatsPage(res, { trainingDays = TRAINING_DAYS, todayStr
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light">
 <title>Adherence Stats</title>
-<script src="/nav.js" defer></script>
+<script src="/nav.js"></script>
 <link rel="stylesheet" href="styles.css">
 <style>
 .stats-summary { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 24px; margin: 0 0 24px; }
@@ -530,8 +529,8 @@ export function handleGetStatsPage(res, { trainingDays = TRAINING_DAYS, todayStr
 .cal-grid { border-collapse: collapse; font-size: 0.82rem; }
 .cal-grid th { padding: 4px 8px; text-align: center; color: var(--muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.03em; }
 .cal-cell { width: 36px; height: 32px; text-align: center; border-radius: 6px; font-size: 0.82rem; }
-.cal-trained  { background: var(--accent); color: #fff; font-weight: 600; }
-.cal-missed   { background: #fee2e2; color: #b91c1c; }
+.cal-trained  { background: var(--accent); color: var(--on-accent); font-weight: 600; }
+.cal-missed   { background: var(--bad-soft); color: var(--bad); }
 .cal-upcoming { background: var(--accent-soft); color: var(--accent); }
 .cal-rest     { color: var(--muted); }
 .cal-empty    { background: transparent; }
@@ -570,7 +569,7 @@ export function handleGetStatsPage(res, { trainingDays = TRAINING_DAYS, todayStr
     ${grid}
     ${isEmpty ? '' : `<div class="legend">
       <span><span class="legend-dot" style="background:var(--accent)"></span>Trained</span>
-      <span><span class="legend-dot" style="background:#fee2e2"></span>Missed</span>
+      <span><span class="legend-dot" style="background:var(--bad-soft)"></span>Missed</span>
       <span><span class="legend-dot" style="background:var(--accent-soft)"></span>Upcoming / Today</span>
       <span><span class="legend-dot" style="background:var(--line)"></span>Rest</span>
     </div>`}

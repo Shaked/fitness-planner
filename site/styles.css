@@ -1,18 +1,49 @@
-/* Shaked's workout plan — light, calm, junk-free. No dark mode by design. */
+/* Shaked's workout plan: calm, junk-free. The colors are those of his other pages (x-threads-ui/tokens.css in Shaked/tailscale):
+   light purple, and dark when /nav.js sets data-theme="dark". Use these variables for every color, so both themes work. */
 
 :root {
-  --bg: #faf9f6;          /* warm paper */
+  color-scheme: light;
+  --bg: #f8f6fd;
   --card: #ffffff;
-  --ink: #1f2933;         /* slate text */
-  --muted: #6b7280;
-  --line: #e7e5e0;
-  --accent: #2f6f4f;      /* calm green */
-  --accent-soft: #eaf3ee;
-  --deload: #b45309;      /* amber for deload/recover */
-  --deload-soft: #fdf3e7;
-  --good: #2f6f4f;
-  --warn: #b45309;
+  --soft: #efeafb;        /* code, table stripes */
+  --ink: #1d1730;
+  --muted: #5c5273;
+  --faint: #8b80a6;
+  --line: #e4ddf3;
+  --accent: #6d28d9;      /* purple */
+  --accent-strong: #5b21b6;
+  --accent-soft: #ede5ff;
+  --on-accent: #ffffff;
+  --deload: #955207;      /* amber for deload/recover */
+  --deload-soft: #fdf3e2;
+  --good: #067647;
+  --warn: #955207;
+  --bad: #b42318;
+  --bad-soft: #fdecea;
+  --review: #0068b3;
   --maxw: 800px;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #100c1c;
+  --card: #18132a;
+  --soft: #231c3a;
+  --ink: #eeeaf7;
+  --muted: #aca3c4;
+  --faint: #776c99;
+  --line: #2e2648;
+  --accent: #b69cff;
+  --accent-strong: #cbb8ff;
+  --accent-soft: #2d2152;
+  --on-accent: #1b0f3d;
+  --deload: #f5b94a;
+  --deload-soft: #33250c;
+  --good: #5ad69a;
+  --warn: #f5b94a;
+  --bad: #ff8577;
+  --bad-soft: #3a1620;
+  --review: #7cb3ff;
 }
 
 * { box-sizing: border-box; }
@@ -45,7 +76,7 @@ main {
   padding: 14px 20px;
   margin: 0 0 20px;
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font-size: 1.05rem;
   font-weight: 600;
   border: none;
@@ -55,7 +86,7 @@ main {
   transition: background 0.15s, opacity 0.15s;
   text-align: center;
 }
-.done-btn:hover:not(:disabled) { background: #235a3e; }
+.done-btn:hover:not(:disabled) { background: var(--accent-strong); }
 .done-btn--confirmed { opacity: 0.72; cursor: default; }
 .done-btn--saving    { opacity: 0.55; cursor: default; }
 .done-btn--error     { background: var(--muted); cursor: default; }
@@ -129,12 +160,12 @@ main {
   color: var(--muted);
   border-radius: 0 6px 6px 0;
 }
-.plan code { background: #f1efe9; padding: 1px 5px; border-radius: 4px; font-size: 0.88em; }
+.plan code { background: var(--soft); padding: 1px 5px; border-radius: 4px; font-size: 0.88em; }
 
 .plan table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.94rem; }
 .plan th, .plan td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .plan thead th { background: var(--card); color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; position: sticky; top: 0; }
-.plan tbody tr:nth-child(even) { background: #fcfbf8; }
+.plan tbody tr:nth-child(even) { background: var(--bg); }
 
 /* tables scroll instead of breaking the layout on small screens */
 .plan table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }

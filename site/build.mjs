@@ -289,9 +289,8 @@ function page({ cfg, cur, planHtml, hero, progress, version, builtAt, basePath }
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light">
 <title>${esc(cfg.title)}</title>
-<script src="/nav.js" defer></script>
+<script src="/nav.js"></script>
 ${baseTag}
 <link rel="stylesheet" href="styles.css">
 </head>
