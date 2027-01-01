@@ -516,6 +516,7 @@ export function handleGetStatsPage(res, { trainingDays = TRAINING_DAYS, todayStr
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>Adherence Stats</title>
+<script src="/nav.js" defer></script>
 <link rel="stylesheet" href="styles.css">
 <style>
 .stats-summary { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 24px; margin: 0 0 24px; }
