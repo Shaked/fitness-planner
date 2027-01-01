@@ -1,6 +1,6 @@
 # Workout Site - Local Tailscale Serve
 
-A tiny site that renders [`../PLAN.md`](../PLAN.md) into a clean, light page for the gym,
+A tiny site that renders [`../PLAN.md`](../PLAN.md) into a clean page for the gym, light or dark,
 served by a small Node HTTP server (`server.mjs`) backed by SQLite. The rendered plan is
 read-only: if the site and `PLAN.md` disagree, `PLAN.md` wins.
 
