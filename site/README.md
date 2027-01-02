@@ -75,7 +75,7 @@ npm test          # migration idempotency, auth matrix, static serving, backups
 
 ```bash
 cd site
-npm install
+npm ci
 npm run dev   # builds ./dist, starts server.mjs (:3000), runs Caddy (:8080)
 ```
 
