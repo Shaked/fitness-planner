@@ -32,7 +32,7 @@ install_dependencies() {
   # Always install at startup: near-instant no-op when current, and the only
   # reliable way to pick up dependency changes across restarts.
   log "ensuring site dependencies"
-  (cd "$SITE" && npm install --no-audit --no-fund)
+  (cd "$SITE" && npm install --no-save --no-audit --no-fund)
 }
 
 build_site() {
@@ -85,9 +85,7 @@ sync_main() {
     return 0
   fi
 
-  # Track package.json: there is no committed lockfile, so it is the manifest
-  # that actually signals dependency changes.
-  package_before="$(git -C "$ROOT" rev-parse HEAD:site/package.json 2>/dev/null || true)"
+  package_before="$(git -C "$ROOT" rev-parse HEAD:site/package-lock.json 2>/dev/null || true)"
   changed_files="$(git -C "$ROOT" diff --name-only "$before" "$remote")"
   log "updating ${before:0:7} -> ${remote:0:7}"
   if ! git -C "$ROOT" merge --ff-only origin/main; then
@@ -95,10 +93,10 @@ sync_main() {
     return 0
   fi
 
-  package_after="$(git -C "$ROOT" rev-parse HEAD:site/package.json 2>/dev/null || true)"
+  package_after="$(git -C "$ROOT" rev-parse HEAD:site/package-lock.json 2>/dev/null || true)"
   if [ "$package_before" != "$package_after" ] || [ ! -d "$SITE/node_modules" ]; then
-    log "package.json changed; refreshing dependencies"
-    (cd "$SITE" && npm install --no-audit --no-fund)
+    log "package-lock.json changed; refreshing dependencies"
+    (cd "$SITE" && npm install --no-save --no-audit --no-fund)
   fi
 
   build_site
